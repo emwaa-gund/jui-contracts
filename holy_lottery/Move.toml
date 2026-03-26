@@ -1,0 +1,11 @@
+[package]
+name = "holy_lottery"
+edition = "2024"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/mainnet" }
+jui = { git = "https://github.com/emwaa-gund/jui-contracts.git", subdir = "jui", rev = "main" }
+
+[addresses]
+holy_lottery = "0x0"
+jui = "0x618e05f8e7405d63339ddade6d5e64887651b5dde73453e53f92c5be7b93ce3c"

@@ -1,0 +1,10 @@
+[package]
+name = "jui"
+edition = "2024"
+published-at = "0x618e05f8e7405d63339ddade6d5e64887651b5dde73453e53f92c5be7b93ce3c"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/mainnet" }
+
+[addresses]
+jui = "0x618e05f8e7405d63339ddade6d5e64887651b5dde73453e53f92c5be7b93ce3c"
